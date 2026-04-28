@@ -1,0 +1,117 @@
+/* ============================= */
+/* 🎯 CONFIGURACIÓN GENERAL */
+/* ============================= */
+
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+/* ============================= */
+/* 🧭 NAVBAR */
+/* ============================= */
+
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+h3 {
+    font-weight: 600;
+}
+
+h5 {
+    color: #333;
+}
+
+/* ============================= */
+/* 📦 CARDS */
+/* ============================= */
+
+.card {
+    border-radius: 10px;
+    border: none;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+/* ============================= */
+/* 📊 TABLAS */
+/* ============================= */
+
+table th {
+    text-align: center;
+    font-size: 14px;
+}
+
+table td {
+    vertical-align: middle;
+    font-size: 14px;
+}
+
+/* Alinear números a la derecha */
+.text-end {
+    text-align: right !important;
+}
+
+/* ============================= */
+/* 💰 TOTALES */
+/* ============================= */
+
+.total-box {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* ============================= */
+/* 🔘 BOTONES */
+/* ============================= */
+
+.btn {
+    border-radius: 8px;
+}
+
+/* ============================= */
+/* 📷 IMÁGENES */
+/* ============================= */
+
+img {
+    object-fit: contain;
+}
+
+/* ============================= */
+/* 📄 FORMULARIOS */
+/* ============================= */
+
+input, select {
+    border-radius: 6px !important;
+}
+
+/* ============================= */
+/* 🦶 FOOTER */
+/* ============================= */
+
+footer {
+    font-size: 13px;
+}
+
+/* ============================= */
+/* 🖨️ MODO IMPRESIÓN */
+/* ============================= */
+
+@media print {
+
+    nav, footer, button {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - Sistema Contable</title>
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- TU CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">Sistema Contable</a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="index.html">Dashboard</a></li>
+                <li class="nav-item"><a class="nav-link" href="diario.html">Libro Diario</a></li>
+                <li class="nav-item"><a class="nav-link" href="mayor.html">Libro Mayor</a></li>
+                <li class="nav-item"><a class="nav-link" href="balance.html">Balance</a></li>
+                <li class="nav-item"><a class="nav-link" href="reportes.html">Reportes</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- CONTENIDO -->
+<div class="container mt-4 flex-grow-1">
+
+    <h2 class="mb-4">Dashboard</h2>
+
+    <!-- CARDS -->
+    <div class="row g-4">
+
+        <div class="col-md-3">
+            <div class="card text-white bg-primary shadow">
+                <div class="card-body">
+                    <h6>Total Asientos</h6>
+                    <h4 id="totalAsientos">0</h4>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-white bg-success shadow">
+                <div class="card-body">
+                    <h6>Total Debe</h6>
+                    <h4 id="totalDebe">S/ 0.00</h4>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-white bg-danger shadow">
+                <div class="card-body">
+                    <h6>Total Haber</h6>
+                    <h4 id="totalHaber">S/ 0.00</h4>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-white bg-warning shadow">
+                <div class="card-body">
+                    <h6>Estado</h6>
+                    <h4 id="estadoBalance">No Cuadrado</h4>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ACCESOS RÁPIDOS -->
+    <div class="card mt-5 shadow">
+        <div class="card-body">
+            <h5>Accesos rápidos</h5>
+
+            <div class="row mt-3">
+
+                <div class="col-md-3">
+                    <a href="diario.html" class="btn btn-primary w-100">Libro Diario</a>
+                </div>
+
+                <div class="col-md-3">
+                    <a href="mayor.html" class="btn btn-success w-100">Libro Mayor</a>
+                </div>
+
+                <div class="col-md-3">
+                    <a href="balance.html" class="btn btn-warning w-100">Balance</a>
+                </div>
+
+                <div class="col-md-3">
+                    <a href="reportes.html" class="btn btn-dark w-100">Reportes</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center mt-5 p-3">
+    <small>© 2026 Sistema Contable - Proyecto Universitario</small>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/api.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

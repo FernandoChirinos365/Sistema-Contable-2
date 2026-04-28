@@ -1,0 +1,332 @@
+/* === RESET Y FUENTES === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bcp-red: #8B0000;
+  --bcp-red-light: #B22222;
+  --bcp-gold: #FFD700;
+  --bcp-white: #FFFFFF;
+  --bcp-gray-light: #F8F9FA;
+  --bcp-gray: #6C757D;
+  --bcp-gray-dark: #343A40;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  overflow-x: hidden;
+}
+
+/* === CONTENEDOR PRINCIPAL === */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  background-image: url('/assets/bcp-background.jpg'); /* Agregar imagen de fondo BCP */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+/* === CONTENIDO PRINCIPAL === */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-left: 280px; /* Mismo ancho que el sidebar */
+  min-height: 100vh;
+  background: rgba(248, 249, 250, 0.95);
+  backdrop-filter: blur(10px);
+}
+
+/* === CONTENIDO DE PÁGINAS === */
+.page-content {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+  background: transparent;
+}
+
+/* === TARJETAS MEJORADAS === */
+.card {
+  background: var(--bcp-white);
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+  border-bottom: 1px solid rgba(139, 0, 0, 0.1);
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+.card-title {
+  color: var(--bcp-red);
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* === BOTONES MEJORADOS === */
+.btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--bcp-red) 0%, var(--bcp-red-light) 100%);
+  color: var(--bcp-white);
+  box-shadow: 0 4px 15px rgba(139, 0, 0, 0.3);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(139, 0, 0, 0.4);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  color: var(--bcp-white);
+  box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);
+}
+
+.btn-success:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(40, 167, 69, 0.4);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--bcp-red);
+  color: var(--bcp-red);
+}
+
+.btn-outline:hover {
+  background: var(--bcp-red);
+  color: var(--bcp-white);
+}
+
+/* === COMPONENTE COMING SOON MEJORADO === */
+.coming-soon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  text-align: center;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(248, 249, 250, 0.9) 100%);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  margin: 20px;
+  padding: 40px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.coming-soon h2 {
+  color: var(--bcp-red);
+  margin-bottom: 1rem;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.coming-soon p {
+  color: var(--bcp-gray);
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  max-width: 500px;
+}
+
+/* === ESTADOS DE CARGA MEJORADOS === */
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+
+.loading-spinner {
+  border: 4px solid rgba(139, 0, 0, 0.1);
+  border-top: 4px solid var(--bcp-red);
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* === MENSAJES MEJORADOS === */
+.error-message {
+  background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+  color: #721c24;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #f5c6cb;
+  margin: 15px 0;
+  box-shadow: 0 4px 15px rgba(220, 53, 69, 0.1);
+}
+
+.success-message {
+  background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+  color: #155724;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #c3e6cb;
+  margin: 15px 0;
+  box-shadow: 0 4px 15px rgba(40, 167, 69, 0.1);
+}
+
+/* === RESPONSIVE DESIGN === */
+@media (max-width: 1024px) {
+  .main-content {
+    margin-left: 80px;
+  }
+  
+  .page-content {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    flex-direction: column;
+  }
+  
+  .main-content {
+    margin-left: 0;
+    margin-top: 60px; /* Para el header móvil */
+  }
+  
+  .page-content {
+    padding: 15px;
+  }
+  
+  .coming-soon {
+    min-height: 300px;
+    margin: 10px;
+    padding: 30px 20px;
+  }
+  
+  .coming-soon h2 {
+    font-size: 2rem;
+  }
+  
+  .card {
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-content {
+    padding: 10px;
+  }
+  
+  .coming-soon h2 {
+    font-size: 1.5rem;
+  }
+  
+  .coming-soon p {
+    font-size: 1rem;
+  }
+  
+  .btn {
+    padding: 10px 20px;
+    font-size: 13px;
+  }
+}
+
+/* === UTILIDADES DE LAYOUT MEJORADAS === */
+.flex {
+  display: flex;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mb-2 {
+  margin-bottom: 1rem;
+}
+
+.mb-4 {
+  margin-bottom: 2rem;
+}
+
+.mt-4 {
+  margin-top: 2rem;
+}
+
+.p-4 {
+  padding: 2rem;
+}
+
+.gap-4 {
+  gap: 2rem;
+}
+
+/* === SCROLLBAR PERSONALIZADO === */
+.page-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.page-content::-webkit-scrollbar-track {
+  background: rgba(139, 0, 0, 0.1);
+  border-radius: 4px;
+}
+
+.page-content::-webkit-scrollbar-thumb {
+  background: var(--bcp-red);
+  border-radius: 4px;
+}
+
+.page-content::-webkit-scrollbar-thumb:hover {
+  background: var(--bcp-red-light);
+}
